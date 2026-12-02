@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T19:18:57Z",
+  "generated_at": "2026-12-02T05:22:25Z",
   "parameters": {
     "half_life_weeks": 52,
     "min_picks": 100,
@@ -21,17 +21,17 @@
   },
   "grade_thresholds": {
     "C": 0.0255,
-    "C+": 0.0277,
-    "B-": 0.0715,
-    "B": 0.0966,
-    "B+": 0.1373,
-    "A-": 0.231,
-    "A": 0.282,
+    "C+": 0.0406,
+    "B-": 0.0757,
+    "B": 0.1129,
+    "B+": 0.183,
+    "A-": 0.2362,
+    "A": 1.3117,
     "A+": 6.1434,
-    "F": -22.2453,
-    "D-": -8.3738,
-    "D": -1.823,
-    "D+": -0.4646
+    "F": -25.9273,
+    "D-": -9.2846,
+    "D": -2.0782,
+    "D+": -0.4548
   },
   "experts": [
     {
@@ -75,14 +75,30 @@
       "grade": "A+"
     },
     {
+      "expert": "john-miller",
+      "expert_name": "John Miller",
+      "outlet": "NBC 26",
+      "score": 1.537,
+      "total_picks": 123,
+      "weighted_picks": 84.6938,
+      "accuracy": 0.7561,
+      "baseline_accuracy": 0.7236,
+      "seasons_active": [
+        2025,
+        2026
+      ],
+      "qualified": true,
+      "grade": "A"
+    },
+    {
       "expert": "chris-simms",
       "expert_name": "Chris Simms",
       "outlet": "ProFootballTalk",
-      "score": 2.2295,
-      "total_picks": 271,
-      "weighted_picks": 120.8798,
-      "accuracy": 0.6679,
-      "baseline_accuracy": 0.6531,
+      "score": 1.3117,
+      "total_picks": 276,
+      "weighted_picks": 125.4692,
+      "accuracy": 0.663,
+      "baseline_accuracy": 0.6522,
       "seasons_active": [
         2025,
         2026
@@ -103,7 +119,7 @@
         2021
       ],
       "qualified": true,
-      "grade": "A"
+      "grade": "A-"
     },
     {
       "expert": "regan-holgate",
@@ -135,7 +151,7 @@
         2024
       ],
       "qualified": true,
-      "grade": "A-"
+      "grade": "B+"
     },
     {
       "expert": "laura-rutledge",
@@ -165,7 +181,7 @@
         2021
       ],
       "qualified": true,
-      "grade": "B+"
+      "grade": "B"
     },
     {
       "expert": "craig-miller",
@@ -195,7 +211,7 @@
         2021
       ],
       "qualified": true,
-      "grade": "B"
+      "grade": "B-"
     },
     {
       "expert": "rob-ninkovich",
@@ -225,7 +241,7 @@
         2022
       ],
       "qualified": true,
-      "grade": "B-"
+      "grade": "C+"
     },
     {
       "expert": "phillip-caldwell",
@@ -255,7 +271,7 @@
         2021
       ],
       "qualified": true,
-      "grade": "C+"
+      "grade": "C"
     },
     {
       "expert": "dana-larson",
@@ -499,22 +515,6 @@
       "grade": "D+"
     },
     {
-      "expert": "john-miller",
-      "expert_name": "John Miller",
-      "outlet": "NBC 26",
-      "score": -0.3163,
-      "total_picks": 107,
-      "weighted_picks": 69.9482,
-      "accuracy": 0.7477,
-      "baseline_accuracy": 0.729,
-      "seasons_active": [
-        2025,
-        2026
-      ],
-      "qualified": true,
-      "grade": "D+"
-    },
-    {
       "expert": "lawrence-iacona",
       "expert_name": "Lawrence Iacona",
       "outlet": "Gridiron Experts",
@@ -560,6 +560,22 @@
       "grade": "D+"
     },
     {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "outlet": "Sporting News",
+      "score": -0.4548,
+      "total_picks": 209,
+      "weighted_picks": 134.2492,
+      "accuracy": 0.6651,
+      "baseline_accuracy": 0.6507,
+      "seasons_active": [
+        2023,
+        2026
+      ],
+      "qualified": true,
+      "grade": "D+"
+    },
+    {
       "expert": "michael-david-smith",
       "expert_name": "Michael David Smith",
       "outlet": "NBC Sports",
@@ -572,7 +588,7 @@
         2022
       ],
       "qualified": true,
-      "grade": "D+"
+      "grade": "D"
     },
     {
       "expert": "brad-castronovo",
@@ -679,36 +695,6 @@
       "baseline_accuracy": 0.6476,
       "seasons_active": [
         2022
-      ],
-      "qualified": true,
-      "grade": "D"
-    },
-    {
-      "expert": "mike-middlehurst-schwartz",
-      "expert_name": "Mike Middlehurst-Schwartz",
-      "outlet": "USA Today",
-      "score": -0.738,
-      "total_picks": 162,
-      "weighted_picks": 137.7942,
-      "accuracy": 0.679,
-      "baseline_accuracy": 0.6852,
-      "seasons_active": [
-        2026
-      ],
-      "qualified": true,
-      "grade": "D"
-    },
-    {
-      "expert": "cynthia-frelund",
-      "expert_name": "Cynthia Frelund",
-      "outlet": "NFL",
-      "score": -0.7869,
-      "total_picks": 116,
-      "weighted_picks": 99.7047,
-      "accuracy": 0.6379,
-      "baseline_accuracy": 0.6466,
-      "seasons_active": [
-        2026
       ],
       "qualified": true,
       "grade": "D"
@@ -827,22 +813,6 @@
       "grade": "D"
     },
     {
-      "expert": "vinnie-iyer",
-      "expert_name": "Vinnie Iyer",
-      "outlet": "Sporting News",
-      "score": -1.3849,
-      "total_picks": 193,
-      "weighted_picks": 119.5036,
-      "accuracy": 0.658,
-      "baseline_accuracy": 0.6477,
-      "seasons_active": [
-        2023,
-        2026
-      ],
-      "qualified": true,
-      "grade": "D"
-    },
-    {
       "expert": "gennaro-filice",
       "expert_name": "Gennaro Filice",
       "outlet": "NFL.com",
@@ -858,14 +828,29 @@
       "grade": "D"
     },
     {
+      "expert": "mike-middlehurst-schwartz",
+      "expert_name": "Mike Middlehurst-Schwartz",
+      "outlet": "USA Today",
+      "score": -1.6489,
+      "total_picks": 178,
+      "weighted_picks": 152.5399,
+      "accuracy": 0.6742,
+      "baseline_accuracy": 0.6854,
+      "seasons_active": [
+        2026
+      ],
+      "qualified": true,
+      "grade": "D"
+    },
+    {
       "expert": "yahoo-users",
       "expert_name": "Yahoo Users",
       "outlet": "Yahoo Sports",
-      "score": -1.823,
-      "total_picks": 1106,
-      "weighted_picks": 319.0896,
-      "accuracy": 0.6618,
-      "baseline_accuracy": 0.66,
+      "score": -1.8177,
+      "total_picks": 1122,
+      "weighted_picks": 333.8352,
+      "accuracy": 0.6622,
+      "baseline_accuracy": 0.6604,
       "seasons_active": [
         2021,
         2022,
@@ -892,7 +877,7 @@
         2026
       ],
       "qualified": true,
-      "grade": "D-"
+      "grade": "D"
     },
     {
       "expert": "geoff-lambert",
@@ -940,6 +925,21 @@
       "grade": "D-"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "outlet": "NFL",
+      "score": -3.5388,
+      "total_picks": 121,
+      "weighted_picks": 104.2941,
+      "accuracy": 0.6116,
+      "baseline_accuracy": 0.6446,
+      "seasons_active": [
+        2026
+      ],
+      "qualified": true,
+      "grade": "D-"
+    },
+    {
       "expert": "cody-benjamin",
       "expert_name": "Cody Benjamin",
       "outlet": "CBS Sports",
@@ -955,6 +955,22 @@
       "grade": "D-"
     },
     {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "outlet": "Sporting News",
+      "score": -4.001,
+      "total_picks": 344,
+      "weighted_picks": 125.3858,
+      "accuracy": 0.6337,
+      "baseline_accuracy": 0.6744,
+      "seasons_active": [
+        2023,
+        2026
+      ],
+      "qualified": true,
+      "grade": "D-"
+    },
+    {
       "expert": "greg-kellogg",
       "expert_name": "Greg Kellogg",
       "outlet": "The Sports Affiliation",
@@ -965,22 +981,6 @@
       "baseline_accuracy": 0.6573,
       "seasons_active": [
         2025,
-        2026
-      ],
-      "qualified": true,
-      "grade": "D-"
-    },
-    {
-      "expert": "bill-bender",
-      "expert_name": "Bill Bender",
-      "outlet": "Sporting News",
-      "score": -4.0115,
-      "total_picks": 328,
-      "weighted_picks": 110.6402,
-      "accuracy": 0.6311,
-      "baseline_accuracy": 0.6738,
-      "seasons_active": [
-        2023,
         2026
       ],
       "qualified": true,
@@ -1038,44 +1038,12 @@
       "expert": "conor-orr",
       "expert_name": "Conor Orr",
       "outlet": "NFL Around the League",
-      "score": -5.4013,
-      "total_picks": 146,
-      "weighted_picks": 125.0475,
-      "accuracy": 0.637,
-      "baseline_accuracy": 0.6781,
+      "score": -5.3995,
+      "total_picks": 162,
+      "weighted_picks": 139.7932,
+      "accuracy": 0.642,
+      "baseline_accuracy": 0.679,
       "seasons_active": [
-        2026
-      ],
-      "qualified": true,
-      "grade": "D-"
-    },
-    {
-      "expert": "ethan-mcreynolds",
-      "expert_name": "Ethan McReynolds",
-      "outlet": "Fox 13 Seattle",
-      "score": -6.3356,
-      "total_picks": 354,
-      "weighted_picks": 202.6564,
-      "accuracy": 0.6356,
-      "baseline_accuracy": 0.6638,
-      "seasons_active": [
-        2025,
-        2026
-      ],
-      "qualified": true,
-      "grade": "D-"
-    },
-    {
-      "expert": "steve-gardner",
-      "expert_name": "Steve Gardner",
-      "outlet": "USA Today",
-      "score": -6.788,
-      "total_picks": 341,
-      "weighted_picks": 180.2735,
-      "accuracy": 0.6158,
-      "baseline_accuracy": 0.654,
-      "seasons_active": [
-        2025,
         2026
       ],
       "qualified": true,
@@ -1085,11 +1053,11 @@
       "expert": "tim-cowlishaw",
       "expert_name": "Tim Cowlishaw",
       "outlet": "Dallas Morning News",
-      "score": -7.1965,
-      "total_picks": 773,
-      "weighted_picks": 159.0619,
-      "accuracy": 0.6391,
-      "baseline_accuracy": 0.6468,
+      "score": -6.2594,
+      "total_picks": 789,
+      "weighted_picks": 173.8075,
+      "accuracy": 0.6413,
+      "baseline_accuracy": 0.6477,
       "seasons_active": [
         2021,
         2022,
@@ -1103,11 +1071,11 @@
       "expert": "jason-reid",
       "expert_name": "Jason Reid",
       "outlet": "ESPN",
-      "score": -7.5203,
-      "total_picks": 1634,
-      "weighted_picks": 361.1911,
-      "accuracy": 0.6359,
-      "baseline_accuracy": 0.6683,
+      "score": -6.5901,
+      "total_picks": 1650,
+      "weighted_picks": 375.9368,
+      "accuracy": 0.637,
+      "baseline_accuracy": 0.6685,
       "seasons_active": [
         2019,
         2020,
@@ -1121,17 +1089,15 @@
       "grade": "D-"
     },
     {
-      "expert": "lindsey-thiry",
-      "expert_name": "Lindsey Thiry",
-      "outlet": "ESPN",
-      "score": -7.827,
-      "total_picks": 961,
-      "weighted_picks": 334.7826,
-      "accuracy": 0.6452,
-      "baseline_accuracy": 0.6816,
+      "expert": "ethan-mcreynolds",
+      "expert_name": "Ethan McReynolds",
+      "outlet": "Fox 13 Seattle",
+      "score": -7.2447,
+      "total_picks": 370,
+      "weighted_picks": 217.4021,
+      "accuracy": 0.6351,
+      "baseline_accuracy": 0.6649,
       "seasons_active": [
-        2023,
-        2024,
         2025,
         2026
       ],
@@ -1139,17 +1105,33 @@
       "grade": "D-"
     },
     {
-      "expert": "mike-florio",
-      "expert_name": "Mike Florio",
-      "outlet": "ProFootballTalk",
-      "score": -8.0142,
-      "total_picks": 788,
-      "weighted_picks": 224.939,
-      "accuracy": 0.6459,
-      "baseline_accuracy": 0.6662,
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "outlet": "USA Today",
+      "score": -7.7058,
+      "total_picks": 357,
+      "weighted_picks": 195.0192,
+      "accuracy": 0.6162,
+      "baseline_accuracy": 0.6555,
       "seasons_active": [
-        2022,
+        2025,
+        2026
+      ],
+      "qualified": true,
+      "grade": "D-"
+    },
+    {
+      "expert": "lindsey-thiry",
+      "expert_name": "Lindsey Thiry",
+      "outlet": "ESPN",
+      "score": -7.813,
+      "total_picks": 977,
+      "weighted_picks": 349.5282,
+      "accuracy": 0.6459,
+      "baseline_accuracy": 0.6817,
+      "seasons_active": [
         2023,
+        2024,
         2025,
         2026
       ],
@@ -1175,14 +1157,32 @@
       "grade": "D-"
     },
     {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "outlet": "ProFootballTalk",
+      "score": -8.9374,
+      "total_picks": 804,
+      "weighted_picks": 239.6846,
+      "accuracy": 0.6455,
+      "baseline_accuracy": 0.6667,
+      "seasons_active": [
+        2022,
+        2023,
+        2025,
+        2026
+      ],
+      "qualified": true,
+      "grade": "D-"
+    },
+    {
       "expert": "matt-bowen",
       "expert_name": "Matt Bowen",
       "outlet": "ESPN",
-      "score": -8.3738,
-      "total_picks": 2789,
-      "weighted_picks": 375.6331,
-      "accuracy": 0.6436,
-      "baseline_accuracy": 0.6671,
+      "score": -9.2846,
+      "total_picks": 2805,
+      "weighted_picks": 390.3788,
+      "accuracy": 0.6435,
+      "baseline_accuracy": 0.6673,
       "seasons_active": [
         2016,
         2017,
@@ -1200,45 +1200,6 @@
       "grade": "D-"
     },
     {
-      "expert": "ben-solak",
-      "expert_name": "Ben Solak",
-      "outlet": "ESPN",
-      "score": -8.4505,
-      "total_picks": 146,
-      "weighted_picks": 123.5413,
-      "accuracy": 0.6164,
-      "baseline_accuracy": 0.6849,
-      "seasons_active": [
-        2026
-      ],
-      "qualified": true,
-      "grade": "F"
-    },
-    {
-      "expert": "mike-clay",
-      "expert_name": "Mike Clay",
-      "outlet": "ESPN",
-      "score": -8.9335,
-      "total_picks": 2535,
-      "weighted_picks": 374.5732,
-      "accuracy": 0.6375,
-      "baseline_accuracy": 0.6694,
-      "seasons_active": [
-        2017,
-        2018,
-        2019,
-        2020,
-        2021,
-        2022,
-        2023,
-        2024,
-        2025,
-        2026
-      ],
-      "qualified": true,
-      "grade": "F"
-    },
-    {
       "expert": "stephania-bell",
       "expert_name": "Stephania Bell",
       "outlet": "ESPN",
@@ -1252,21 +1213,6 @@
         2023,
         2024,
         2025
-      ],
-      "qualified": true,
-      "grade": "F"
-    },
-    {
-      "expert": "kevin-patra",
-      "expert_name": "Kevin Patra",
-      "outlet": "NFL Around the League",
-      "score": -9.7571,
-      "total_picks": 162,
-      "weighted_picks": 137.7942,
-      "accuracy": 0.6111,
-      "baseline_accuracy": 0.6852,
-      "seasons_active": [
-        2026
       ],
       "qualified": true,
       "grade": "F"
@@ -1290,31 +1236,14 @@
       "grade": "F"
     },
     {
-      "expert": "jarrett-bell",
-      "expert_name": "Jarrett Bell",
-      "outlet": "USA Today",
-      "score": -10.1358,
-      "total_picks": 475,
-      "weighted_picks": 157.2873,
-      "accuracy": 0.6316,
-      "baseline_accuracy": 0.6674,
-      "seasons_active": [
-        2022,
-        2023,
-        2026
-      ],
-      "qualified": true,
-      "grade": "F"
-    },
-    {
       "expert": "dave-richard",
       "expert_name": "Dave Richard",
       "outlet": "CBS Sports",
-      "score": -10.4739,
-      "total_picks": 1072,
-      "weighted_picks": 247.0155,
-      "accuracy": 0.6334,
-      "baseline_accuracy": 0.6539,
+      "score": -10.4668,
+      "total_picks": 1088,
+      "weighted_picks": 261.7611,
+      "accuracy": 0.6342,
+      "baseline_accuracy": 0.6544,
       "seasons_active": [
         2021,
         2022,
@@ -1327,20 +1256,41 @@
       "grade": "F"
     },
     {
-      "expert": "pete-prisco",
-      "expert_name": "Pete Prisco",
-      "outlet": "CBS Sports",
-      "score": -11.1732,
-      "total_picks": 1438,
-      "weighted_picks": 361.3658,
-      "accuracy": 0.6363,
-      "baseline_accuracy": 0.669,
+      "expert": "mike-clay",
+      "expert_name": "Mike Clay",
+      "outlet": "ESPN",
+      "score": -10.7728,
+      "total_picks": 2551,
+      "weighted_picks": 389.3188,
+      "accuracy": 0.637,
+      "baseline_accuracy": 0.6695,
       "seasons_active": [
+        2017,
+        2018,
+        2019,
+        2020,
         2021,
         2022,
         2023,
         2024,
         2025,
+        2026
+      ],
+      "qualified": true,
+      "grade": "F"
+    },
+    {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "outlet": "USA Today",
+      "score": -11.0537,
+      "total_picks": 491,
+      "weighted_picks": 172.033,
+      "accuracy": 0.6314,
+      "baseline_accuracy": 0.668,
+      "seasons_active": [
+        2022,
+        2023,
         2026
       ],
       "qualified": true,
@@ -1367,32 +1317,14 @@
       "grade": "F"
     },
     {
-      "expert": "eric-moody",
-      "expert_name": "Eric Moody",
-      "outlet": "ESPN",
-      "score": -11.4271,
-      "total_picks": 977,
-      "weighted_picks": 347.5293,
-      "accuracy": 0.6499,
-      "baseline_accuracy": 0.6827,
-      "seasons_active": [
-        2023,
-        2024,
-        2025,
-        2026
-      ],
-      "qualified": true,
-      "grade": "F"
-    },
-    {
-      "expert": "bucky-brooks",
-      "expert_name": "Bucky Brooks",
-      "outlet": "NFL",
-      "score": -12.1818,
-      "total_picks": 118,
-      "weighted_picks": 100.8245,
-      "accuracy": 0.6017,
-      "baseline_accuracy": 0.7203,
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "outlet": "NFL Around the League",
+      "score": -11.5911,
+      "total_picks": 178,
+      "weighted_picks": 152.5399,
+      "accuracy": 0.6067,
+      "baseline_accuracy": 0.6854,
       "seasons_active": [
         2026
       ],
@@ -1400,30 +1332,14 @@
       "grade": "F"
     },
     {
-      "expert": "colleen-wolfe",
-      "expert_name": "Colleen Wolfe",
-      "outlet": "NFL",
-      "score": -13.0166,
-      "total_picks": 210,
-      "weighted_picks": 142.5772,
-      "accuracy": 0.5857,
-      "baseline_accuracy": 0.6667,
-      "seasons_active": [
-        2023,
-        2026
-      ],
-      "qualified": true,
-      "grade": "F"
-    },
-    {
-      "expert": "jeremy-fowler",
-      "expert_name": "Jeremy Fowler",
-      "outlet": "ESPN",
-      "score": -13.7318,
-      "total_picks": 1516,
-      "weighted_picks": 368.9794,
-      "accuracy": 0.6339,
-      "baseline_accuracy": 0.6682,
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "outlet": "CBS Sports",
+      "score": -12.0876,
+      "total_picks": 1454,
+      "weighted_picks": 376.1115,
+      "accuracy": 0.6362,
+      "baseline_accuracy": 0.6692,
       "seasons_active": [
         2021,
         2022,
@@ -1436,15 +1352,31 @@
       "grade": "F"
     },
     {
-      "expert": "kalyn-kahler",
-      "expert_name": "Kalyn Kahler",
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
       "outlet": "ESPN",
-      "score": -14.8916,
-      "total_picks": 688,
-      "weighted_picks": 303.9401,
-      "accuracy": 0.6206,
-      "baseline_accuracy": 0.6831,
+      "score": -12.1256,
+      "total_picks": 162,
+      "weighted_picks": 138.2869,
+      "accuracy": 0.5988,
+      "baseline_accuracy": 0.6852,
       "seasons_active": [
+        2026
+      ],
+      "qualified": true,
+      "grade": "F"
+    },
+    {
+      "expert": "eric-moody",
+      "expert_name": "Eric Moody",
+      "outlet": "ESPN",
+      "score": -12.345,
+      "total_picks": 993,
+      "weighted_picks": 362.2749,
+      "accuracy": 0.6495,
+      "baseline_accuracy": 0.6828,
+      "seasons_active": [
+        2023,
         2024,
         2025,
         2026
@@ -1453,16 +1385,31 @@
       "grade": "F"
     },
     {
-      "expert": "pamela-maldonado",
-      "expert_name": "Pamela Maldonado",
-      "outlet": "ESPN",
-      "score": -14.9959,
-      "total_picks": 432,
-      "weighted_picks": 256.6453,
-      "accuracy": 0.6088,
-      "baseline_accuracy": 0.6644,
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "outlet": "NFL",
+      "score": -13.0131,
+      "total_picks": 226,
+      "weighted_picks": 157.3228,
+      "accuracy": 0.5929,
+      "baseline_accuracy": 0.6681,
       "seasons_active": [
-        2025,
+        2023,
+        2026
+      ],
+      "qualified": true,
+      "grade": "F"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "outlet": "NFL",
+      "score": -14.0158,
+      "total_picks": 134,
+      "weighted_picks": 115.5702,
+      "accuracy": 0.597,
+      "baseline_accuracy": 0.7164,
+      "seasons_active": [
         2026
       ],
       "qualified": true,
@@ -1481,6 +1428,23 @@
         2021,
         2022,
         2023,
+        2024,
+        2025,
+        2026
+      ],
+      "qualified": true,
+      "grade": "F"
+    },
+    {
+      "expert": "kalyn-kahler",
+      "expert_name": "Kalyn Kahler",
+      "outlet": "ESPN",
+      "score": -16.7239,
+      "total_picks": 704,
+      "weighted_picks": 318.6858,
+      "accuracy": 0.6193,
+      "baseline_accuracy": 0.6832,
+      "seasons_active": [
         2024,
         2025,
         2026
@@ -1509,14 +1473,50 @@
       "grade": "F"
     },
     {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "outlet": "ESPN",
+      "score": -17.4068,
+      "total_picks": 1532,
+      "weighted_picks": 383.725,
+      "accuracy": 0.6319,
+      "baseline_accuracy": 0.6684,
+      "seasons_active": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "qualified": true,
+      "grade": "F"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "outlet": "ESPN",
+      "score": -18.6744,
+      "total_picks": 448,
+      "weighted_picks": 271.391,
+      "accuracy": 0.6027,
+      "baseline_accuracy": 0.6652,
+      "seasons_active": [
+        2025,
+        2026
+      ],
+      "qualified": true,
+      "grade": "F"
+    },
+    {
       "expert": "dan-graziano",
       "expert_name": "Dan Graziano",
       "outlet": "ESPN",
-      "score": -20.0186,
-      "total_picks": 2791,
-      "weighted_picks": 376.5738,
-      "accuracy": 0.607,
-      "baseline_accuracy": 0.6674,
+      "score": -21.8526,
+      "total_picks": 2807,
+      "weighted_picks": 391.3194,
+      "accuracy": 0.6067,
+      "baseline_accuracy": 0.6675,
       "seasons_active": [
         2016,
         2017,
@@ -1537,11 +1537,11 @@
       "expert": "seth-wickersham",
       "expert_name": "Seth Wickersham",
       "outlet": "ESPN",
-      "score": -22.2453,
-      "total_picks": 3046,
-      "weighted_picks": 376.6789,
-      "accuracy": 0.6001,
-      "baseline_accuracy": 0.664,
+      "score": -25.9273,
+      "total_picks": 3062,
+      "weighted_picks": 391.4246,
+      "accuracy": 0.5993,
+      "baseline_accuracy": 0.6642,
       "seasons_active": [
         2015,
         2016,
