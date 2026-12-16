@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "through_week": 12,
+  "through_week": 14,
   "experts": [
     {
       "expert": "greg-kellogg",
@@ -27,12 +27,12 @@
       "expert": "john-miller",
       "expert_name": "John Miller",
       "outlet": "NBC 26",
-      "correct": 55,
-      "total": 75,
-      "accuracy": 0.733,
-      "ats_correct": 48.5,
-      "ats_total": 75,
-      "ats_accuracy": 0.647,
+      "correct": 65,
+      "total": 90,
+      "accuracy": 0.722,
+      "ats_correct": 54.5,
+      "ats_total": 90,
+      "ats_accuracy": 0.606,
       "qualified": false,
       "weekly": [
         {
@@ -69,6 +69,13 @@
           "total": 16,
           "ats_correct": 11.5,
           "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 10,
+          "total": 15,
+          "ats_correct": 6.0,
+          "ats_total": 15
         }
       ]
     },
@@ -104,12 +111,12 @@
       "expert": "draftkings",
       "expert_name": "DraftKings",
       "outlet": "DraftKings",
-      "correct": 53,
-      "total": 75,
-      "accuracy": 0.707,
-      "ats_correct": 41.0,
-      "ats_total": 75,
-      "ats_accuracy": 0.547,
+      "correct": 63,
+      "total": 90,
+      "accuracy": 0.7,
+      "ats_correct": 47.0,
+      "ats_total": 90,
+      "ats_accuracy": 0.522,
       "qualified": false,
       "weekly": [
         {
@@ -146,6 +153,13 @@
           "total": 14,
           "ats_correct": 8.0,
           "ats_total": 14
+        },
+        {
+          "week": 14,
+          "correct": 10,
+          "total": 15,
+          "ats_correct": 6.0,
+          "ats_total": 15
         }
       ]
     },
@@ -153,12 +167,12 @@
       "expert": "fanduel",
       "expert_name": "FanDuel",
       "outlet": "FanDuel",
-      "correct": 53,
-      "total": 75,
-      "accuracy": 0.707,
-      "ats_correct": 41.0,
-      "ats_total": 75,
-      "ats_accuracy": 0.547,
+      "correct": 63,
+      "total": 90,
+      "accuracy": 0.7,
+      "ats_correct": 47.0,
+      "ats_total": 90,
+      "ats_accuracy": 0.522,
       "qualified": false,
       "weekly": [
         {
@@ -195,6 +209,13 @@
           "total": 14,
           "ats_correct": 8.0,
           "ats_total": 14
+        },
+        {
+          "week": 14,
+          "correct": 10,
+          "total": 15,
+          "ats_correct": 6.0,
+          "ats_total": 15
         }
       ]
     },
@@ -202,12 +223,12 @@
       "expert": "mike-middlehurst-schwartz",
       "expert_name": "Mike Middlehurst-Schwartz",
       "outlet": "USA Today",
-      "correct": 120,
-      "total": 178,
-      "accuracy": 0.674,
-      "ats_correct": 96.5,
-      "ats_total": 178,
-      "ats_accuracy": 0.542,
+      "correct": 132,
+      "total": 193,
+      "accuracy": 0.684,
+      "ats_correct": 104.5,
+      "ats_total": 193,
+      "ats_accuracy": 0.541,
       "qualified": true,
       "weekly": [
         {
@@ -293,6 +314,13 @@
           "total": 16,
           "ats_correct": 8.5,
           "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 12,
+          "total": 15,
+          "ats_correct": 8.0,
+          "ats_total": 15
         }
       ]
     },
@@ -300,12 +328,12 @@
       "expert": "yahoo-users",
       "expert_name": "Yahoo Users",
       "outlet": "Yahoo Sports",
-      "correct": 120,
-      "total": 178,
+      "correct": 130,
+      "total": 193,
       "accuracy": 0.674,
-      "ats_correct": 91.5,
-      "ats_total": 178,
-      "ats_accuracy": 0.514,
+      "ats_correct": 97.5,
+      "ats_total": 193,
+      "ats_accuracy": 0.505,
       "qualified": true,
       "weekly": [
         {
@@ -391,6 +419,90 @@
           "total": 16,
           "ats_correct": 8.5,
           "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 10,
+          "total": 15,
+          "ats_correct": 6.0,
+          "ats_total": 15
+        }
+      ]
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "outlet": "Sporting News",
+      "correct": 89,
+      "total": 132,
+      "accuracy": 0.674,
+      "ats_correct": 71.5,
+      "ats_total": 132,
+      "ats_accuracy": 0.542,
+      "qualified": true,
+      "weekly": [
+        {
+          "week": 1,
+          "correct": 12,
+          "total": 16,
+          "ats_correct": 9.5,
+          "ats_total": 16
+        },
+        {
+          "week": 2,
+          "correct": 11,
+          "total": 16,
+          "ats_correct": 8.0,
+          "ats_total": 16
+        },
+        {
+          "week": 5,
+          "correct": 9,
+          "total": 14,
+          "ats_correct": 7.5,
+          "ats_total": 14
+        },
+        {
+          "week": 6,
+          "correct": 9,
+          "total": 14,
+          "ats_correct": 6.0,
+          "ats_total": 14
+        },
+        {
+          "week": 8,
+          "correct": 11,
+          "total": 14,
+          "ats_correct": 9.0,
+          "ats_total": 14
+        },
+        {
+          "week": 10,
+          "correct": 7,
+          "total": 14,
+          "ats_correct": 8.0,
+          "ats_total": 14
+        },
+        {
+          "week": 11,
+          "correct": 7,
+          "total": 13,
+          "ats_correct": 7.0,
+          "ats_total": 13
+        },
+        {
+          "week": 12,
+          "correct": 11,
+          "total": 16,
+          "ats_correct": 8.5,
+          "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 12,
+          "total": 15,
+          "ats_correct": 8.0,
+          "ats_total": 15
         }
       ]
     },
@@ -461,12 +573,12 @@
       "expert": "jason-reid",
       "expert_name": "Jason Reid",
       "outlet": "ESPN",
-      "correct": 119,
-      "total": 178,
-      "accuracy": 0.669,
-      "ats_correct": 95.5,
-      "ats_total": 178,
-      "ats_accuracy": 0.537,
+      "correct": 129,
+      "total": 193,
+      "accuracy": 0.668,
+      "ats_correct": 101.5,
+      "ats_total": 193,
+      "ats_accuracy": 0.526,
       "qualified": true,
       "weekly": [
         {
@@ -552,6 +664,13 @@
           "total": 16,
           "ats_correct": 10.5,
           "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 10,
+          "total": 15,
+          "ats_correct": 6.0,
+          "ats_total": 15
         }
       ]
     },
@@ -559,12 +678,12 @@
       "expert": "lindsey-thiry",
       "expert_name": "Lindsey Thiry",
       "outlet": "ESPN",
-      "correct": 108,
-      "total": 162,
+      "correct": 118,
+      "total": 177,
       "accuracy": 0.667,
-      "ats_correct": 87.0,
-      "ats_total": 162,
-      "ats_accuracy": 0.537,
+      "ats_correct": 93.0,
+      "ats_total": 177,
+      "ats_accuracy": 0.525,
       "qualified": true,
       "weekly": [
         {
@@ -643,6 +762,13 @@
           "total": 16,
           "ats_correct": 8.5,
           "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 10,
+          "total": 15,
+          "ats_correct": 6.0,
+          "ats_total": 15
         }
       ]
     },
@@ -650,12 +776,12 @@
       "expert": "vinnie-iyer",
       "expert_name": "Vinnie Iyer",
       "outlet": "Sporting News",
-      "correct": 100,
-      "total": 150,
+      "correct": 110,
+      "total": 165,
       "accuracy": 0.667,
-      "ats_correct": 80.5,
-      "ats_total": 150,
-      "ats_accuracy": 0.537,
+      "ats_correct": 86.5,
+      "ats_total": 165,
+      "ats_accuracy": 0.524,
       "qualified": true,
       "weekly": [
         {
@@ -727,47 +853,68 @@
           "total": 16,
           "ats_correct": 10.5,
           "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 10,
+          "total": 15,
+          "ats_correct": 6.0,
+          "ats_total": 15
         }
       ]
     },
     {
-      "expert": "bill-bender",
-      "expert_name": "Bill Bender",
-      "outlet": "Sporting News",
-      "correct": 77,
-      "total": 117,
-      "accuracy": 0.658,
-      "ats_correct": 63.5,
-      "ats_total": 117,
-      "ats_accuracy": 0.543,
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "outlet": "Dallas Morning News",
+      "correct": 117,
+      "total": 177,
+      "accuracy": 0.661,
+      "ats_correct": 98.5,
+      "ats_total": 177,
+      "ats_accuracy": 0.556,
       "qualified": true,
       "weekly": [
         {
           "week": 1,
-          "correct": 12,
+          "correct": 9,
           "total": 16,
-          "ats_correct": 9.5,
+          "ats_correct": 6.5,
           "ats_total": 16
         },
         {
-          "week": 2,
-          "correct": 11,
+          "week": 3,
+          "correct": 8,
           "total": 16,
-          "ats_correct": 8.0,
+          "ats_correct": 7.0,
+          "ats_total": 16
+        },
+        {
+          "week": 4,
+          "correct": 10,
+          "total": 16,
+          "ats_correct": 10.0,
           "ats_total": 16
         },
         {
           "week": 5,
-          "correct": 9,
+          "correct": 7,
           "total": 14,
-          "ats_correct": 7.5,
+          "ats_correct": 5.5,
           "ats_total": 14
         },
         {
           "week": 6,
-          "correct": 9,
+          "correct": 8,
           "total": 14,
-          "ats_correct": 6.0,
+          "ats_correct": 5.0,
+          "ats_total": 14
+        },
+        {
+          "week": 7,
+          "correct": 8,
+          "total": 14,
+          "ats_correct": 8.0,
           "ats_total": 14
         },
         {
@@ -778,25 +925,39 @@
           "ats_total": 14
         },
         {
+          "week": 9,
+          "correct": 12,
+          "total": 15,
+          "ats_correct": 11.0,
+          "ats_total": 15
+        },
+        {
           "week": 10,
-          "correct": 7,
+          "correct": 11,
           "total": 14,
-          "ats_correct": 8.0,
+          "ats_correct": 12.0,
           "ats_total": 14
         },
         {
           "week": 11,
-          "correct": 7,
+          "correct": 8,
           "total": 13,
-          "ats_correct": 7.0,
+          "ats_correct": 6.0,
           "ats_total": 13
         },
         {
           "week": 12,
-          "correct": 11,
+          "correct": 12,
           "total": 16,
-          "ats_correct": 8.5,
+          "ats_correct": 9.5,
           "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 13,
+          "total": 15,
+          "ats_correct": 9.0,
+          "ats_total": 15
         }
       ]
     },
@@ -804,12 +965,12 @@
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "outlet": "ESPN",
-      "correct": 115,
-      "total": 176,
-      "accuracy": 0.653,
-      "ats_correct": 89.5,
-      "ats_total": 176,
-      "ats_accuracy": 0.509,
+      "correct": 126,
+      "total": 191,
+      "accuracy": 0.66,
+      "ats_correct": 96.5,
+      "ats_total": 191,
+      "ats_accuracy": 0.505,
       "qualified": true,
       "weekly": [
         {
@@ -895,6 +1056,111 @@
           "total": 16,
           "ats_correct": 9.5,
           "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 11,
+          "total": 15,
+          "ats_correct": 7.0,
+          "ats_total": 15
+        }
+      ]
+    },
+    {
+      "expert": "kalyn-kahler",
+      "expert_name": "Kalyn Kahler",
+      "outlet": "ESPN",
+      "correct": 116,
+      "total": 176,
+      "accuracy": 0.659,
+      "ats_correct": 94.0,
+      "ats_total": 176,
+      "ats_accuracy": 0.534,
+      "qualified": true,
+      "weekly": [
+        {
+          "week": 2,
+          "correct": 7,
+          "total": 16,
+          "ats_correct": 4.0,
+          "ats_total": 16
+        },
+        {
+          "week": 3,
+          "correct": 7,
+          "total": 15,
+          "ats_correct": 6.0,
+          "ats_total": 15
+        },
+        {
+          "week": 4,
+          "correct": 13,
+          "total": 16,
+          "ats_correct": 9.0,
+          "ats_total": 16
+        },
+        {
+          "week": 5,
+          "correct": 9,
+          "total": 14,
+          "ats_correct": 7.5,
+          "ats_total": 14
+        },
+        {
+          "week": 6,
+          "correct": 9,
+          "total": 14,
+          "ats_correct": 6.0,
+          "ats_total": 14
+        },
+        {
+          "week": 7,
+          "correct": 7,
+          "total": 14,
+          "ats_correct": 7.0,
+          "ats_total": 14
+        },
+        {
+          "week": 8,
+          "correct": 11,
+          "total": 14,
+          "ats_correct": 9.0,
+          "ats_total": 14
+        },
+        {
+          "week": 9,
+          "correct": 14,
+          "total": 15,
+          "ats_correct": 13.0,
+          "ats_total": 15
+        },
+        {
+          "week": 10,
+          "correct": 10,
+          "total": 14,
+          "ats_correct": 11.0,
+          "ats_total": 14
+        },
+        {
+          "week": 11,
+          "correct": 8,
+          "total": 13,
+          "ats_correct": 6.0,
+          "ats_total": 13
+        },
+        {
+          "week": 12,
+          "correct": 9,
+          "total": 16,
+          "ats_correct": 7.5,
+          "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 12,
+          "total": 15,
+          "ats_correct": 8.0,
+          "ats_total": 15
         }
       ]
     },
@@ -902,12 +1168,12 @@
       "expert": "eric-moody",
       "expert_name": "Eric Moody",
       "outlet": "ESPN",
-      "correct": 116,
-      "total": 178,
-      "accuracy": 0.652,
-      "ats_correct": 88.5,
-      "ats_total": 178,
-      "ats_accuracy": 0.497,
+      "correct": 127,
+      "total": 193,
+      "accuracy": 0.658,
+      "ats_correct": 95.5,
+      "ats_total": 193,
+      "ats_accuracy": 0.495,
       "qualified": true,
       "weekly": [
         {
@@ -993,6 +1259,384 @@
           "total": 16,
           "ats_correct": 7.5,
           "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 11,
+          "total": 15,
+          "ats_correct": 7.0,
+          "ats_total": 15
+        }
+      ]
+    },
+    {
+      "expert": "dan-graziano",
+      "expert_name": "Dan Graziano",
+      "outlet": "ESPN",
+      "correct": 125,
+      "total": 193,
+      "accuracy": 0.648,
+      "ats_correct": 104.5,
+      "ats_total": 193,
+      "ats_accuracy": 0.541,
+      "qualified": true,
+      "weekly": [
+        {
+          "week": 1,
+          "correct": 11,
+          "total": 16,
+          "ats_correct": 9.5,
+          "ats_total": 16
+        },
+        {
+          "week": 2,
+          "correct": 10,
+          "total": 16,
+          "ats_correct": 9.0,
+          "ats_total": 16
+        },
+        {
+          "week": 3,
+          "correct": 7,
+          "total": 16,
+          "ats_correct": 5.0,
+          "ats_total": 16
+        },
+        {
+          "week": 4,
+          "correct": 11,
+          "total": 16,
+          "ats_correct": 7.0,
+          "ats_total": 16
+        },
+        {
+          "week": 5,
+          "correct": 8,
+          "total": 14,
+          "ats_correct": 6.5,
+          "ats_total": 14
+        },
+        {
+          "week": 6,
+          "correct": 7,
+          "total": 14,
+          "ats_correct": 6.0,
+          "ats_total": 14
+        },
+        {
+          "week": 7,
+          "correct": 9,
+          "total": 14,
+          "ats_correct": 9.0,
+          "ats_total": 14
+        },
+        {
+          "week": 8,
+          "correct": 12,
+          "total": 14,
+          "ats_correct": 10.0,
+          "ats_total": 14
+        },
+        {
+          "week": 9,
+          "correct": 10,
+          "total": 15,
+          "ats_correct": 9.0,
+          "ats_total": 15
+        },
+        {
+          "week": 10,
+          "correct": 11,
+          "total": 14,
+          "ats_correct": 12.0,
+          "ats_total": 14
+        },
+        {
+          "week": 11,
+          "correct": 8,
+          "total": 13,
+          "ats_correct": 6.0,
+          "ats_total": 13
+        },
+        {
+          "week": 12,
+          "correct": 9,
+          "total": 16,
+          "ats_correct": 7.5,
+          "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 12,
+          "total": 15,
+          "ats_correct": 8.0,
+          "ats_total": 15
+        }
+      ]
+    },
+    {
+      "expert": "matt-bowen",
+      "expert_name": "Matt Bowen",
+      "outlet": "ESPN",
+      "correct": 124,
+      "total": 192,
+      "accuracy": 0.646,
+      "ats_correct": 102.0,
+      "ats_total": 192,
+      "ats_accuracy": 0.531,
+      "qualified": true,
+      "weekly": [
+        {
+          "week": 1,
+          "correct": 12,
+          "total": 16,
+          "ats_correct": 9.5,
+          "ats_total": 16
+        },
+        {
+          "week": 2,
+          "correct": 10,
+          "total": 16,
+          "ats_correct": 7.0,
+          "ats_total": 16
+        },
+        {
+          "week": 3,
+          "correct": 7,
+          "total": 16,
+          "ats_correct": 6.0,
+          "ats_total": 16
+        },
+        {
+          "week": 4,
+          "correct": 9,
+          "total": 15,
+          "ats_correct": 5.5,
+          "ats_total": 15
+        },
+        {
+          "week": 5,
+          "correct": 9,
+          "total": 14,
+          "ats_correct": 7.5,
+          "ats_total": 14
+        },
+        {
+          "week": 6,
+          "correct": 8,
+          "total": 14,
+          "ats_correct": 5.0,
+          "ats_total": 14
+        },
+        {
+          "week": 7,
+          "correct": 7,
+          "total": 14,
+          "ats_correct": 7.0,
+          "ats_total": 14
+        },
+        {
+          "week": 8,
+          "correct": 10,
+          "total": 14,
+          "ats_correct": 8.0,
+          "ats_total": 14
+        },
+        {
+          "week": 9,
+          "correct": 14,
+          "total": 15,
+          "ats_correct": 13.0,
+          "ats_total": 15
+        },
+        {
+          "week": 10,
+          "correct": 10,
+          "total": 14,
+          "ats_correct": 11.0,
+          "ats_total": 14
+        },
+        {
+          "week": 11,
+          "correct": 8,
+          "total": 13,
+          "ats_correct": 8.0,
+          "ats_total": 13
+        },
+        {
+          "week": 12,
+          "correct": 10,
+          "total": 16,
+          "ats_correct": 8.5,
+          "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 10,
+          "total": 15,
+          "ats_correct": 6.0,
+          "ats_total": 15
+        }
+      ]
+    },
+    {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "outlet": "NFL Around the League",
+      "correct": 114,
+      "total": 177,
+      "accuracy": 0.644,
+      "ats_correct": 92.0,
+      "ats_total": 177,
+      "ats_accuracy": 0.52,
+      "qualified": true,
+      "weekly": [
+        {
+          "week": 2,
+          "correct": 12,
+          "total": 16,
+          "ats_correct": 9.0,
+          "ats_total": 16
+        },
+        {
+          "week": 3,
+          "correct": 11,
+          "total": 16,
+          "ats_correct": 9.0,
+          "ats_total": 16
+        },
+        {
+          "week": 4,
+          "correct": 10,
+          "total": 16,
+          "ats_correct": 8.0,
+          "ats_total": 16
+        },
+        {
+          "week": 5,
+          "correct": 6,
+          "total": 14,
+          "ats_correct": 4.5,
+          "ats_total": 14
+        },
+        {
+          "week": 6,
+          "correct": 7,
+          "total": 14,
+          "ats_correct": 6.0,
+          "ats_total": 14
+        },
+        {
+          "week": 7,
+          "correct": 10,
+          "total": 14,
+          "ats_correct": 8.0,
+          "ats_total": 14
+        },
+        {
+          "week": 8,
+          "correct": 8,
+          "total": 14,
+          "ats_correct": 6.0,
+          "ats_total": 14
+        },
+        {
+          "week": 9,
+          "correct": 11,
+          "total": 15,
+          "ats_correct": 10.0,
+          "ats_total": 15
+        },
+        {
+          "week": 10,
+          "correct": 10,
+          "total": 14,
+          "ats_correct": 11.0,
+          "ats_total": 14
+        },
+        {
+          "week": 11,
+          "correct": 8,
+          "total": 13,
+          "ats_correct": 6.0,
+          "ats_total": 13
+        },
+        {
+          "week": 12,
+          "correct": 11,
+          "total": 16,
+          "ats_correct": 8.5,
+          "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 10,
+          "total": 15,
+          "ats_correct": 6.0,
+          "ats_total": 15
+        }
+      ]
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "outlet": "USA Today",
+      "correct": 67,
+      "total": 104,
+      "accuracy": 0.644,
+      "ats_correct": 54.0,
+      "ats_total": 104,
+      "ats_accuracy": 0.519,
+      "qualified": true,
+      "weekly": [
+        {
+          "week": 1,
+          "correct": 13,
+          "total": 16,
+          "ats_correct": 10.5,
+          "ats_total": 16
+        },
+        {
+          "week": 3,
+          "correct": 8,
+          "total": 16,
+          "ats_correct": 7.0,
+          "ats_total": 16
+        },
+        {
+          "week": 6,
+          "correct": 8,
+          "total": 14,
+          "ats_correct": 7.0,
+          "ats_total": 14
+        },
+        {
+          "week": 8,
+          "correct": 11,
+          "total": 14,
+          "ats_correct": 9.0,
+          "ats_total": 14
+        },
+        {
+          "week": 11,
+          "correct": 6,
+          "total": 13,
+          "ats_correct": 6.0,
+          "ats_total": 13
+        },
+        {
+          "week": 12,
+          "correct": 10,
+          "total": 16,
+          "ats_correct": 7.5,
+          "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 11,
+          "total": 15,
+          "ats_correct": 7.0,
+          "ats_total": 15
         }
       ]
     },
@@ -1000,12 +1644,12 @@
       "expert": "pete-prisco",
       "expert_name": "Pete Prisco",
       "outlet": "CBS Sports",
-      "correct": 115,
-      "total": 178,
-      "accuracy": 0.646,
-      "ats_correct": 86.5,
-      "ats_total": 178,
-      "ats_accuracy": 0.486,
+      "correct": 124,
+      "total": 193,
+      "accuracy": 0.642,
+      "ats_correct": 93.5,
+      "ats_total": 193,
+      "ats_accuracy": 0.484,
       "qualified": true,
       "weekly": [
         {
@@ -1091,227 +1735,38 @@
           "total": 16,
           "ats_correct": 7.5,
           "ats_total": 16
-        }
-      ]
-    },
-    {
-      "expert": "kalyn-kahler",
-      "expert_name": "Kalyn Kahler",
-      "outlet": "ESPN",
-      "correct": 104,
-      "total": 161,
-      "accuracy": 0.646,
-      "ats_correct": 86.0,
-      "ats_total": 161,
-      "ats_accuracy": 0.534,
-      "qualified": true,
-      "weekly": [
-        {
-          "week": 2,
-          "correct": 7,
-          "total": 16,
-          "ats_correct": 4.0,
-          "ats_total": 16
         },
         {
-          "week": 3,
-          "correct": 7,
+          "week": 14,
+          "correct": 9,
           "total": 15,
-          "ats_correct": 6.0,
-          "ats_total": 15
-        },
-        {
-          "week": 4,
-          "correct": 13,
-          "total": 16,
-          "ats_correct": 9.0,
-          "ats_total": 16
-        },
-        {
-          "week": 5,
-          "correct": 9,
-          "total": 14,
-          "ats_correct": 7.5,
-          "ats_total": 14
-        },
-        {
-          "week": 6,
-          "correct": 9,
-          "total": 14,
-          "ats_correct": 6.0,
-          "ats_total": 14
-        },
-        {
-          "week": 7,
-          "correct": 7,
-          "total": 14,
           "ats_correct": 7.0,
-          "ats_total": 14
-        },
-        {
-          "week": 8,
-          "correct": 11,
-          "total": 14,
-          "ats_correct": 9.0,
-          "ats_total": 14
-        },
-        {
-          "week": 9,
-          "correct": 14,
-          "total": 15,
-          "ats_correct": 13.0,
           "ats_total": 15
-        },
-        {
-          "week": 10,
-          "correct": 10,
-          "total": 14,
-          "ats_correct": 11.0,
-          "ats_total": 14
-        },
-        {
-          "week": 11,
-          "correct": 8,
-          "total": 13,
-          "ats_correct": 6.0,
-          "ats_total": 13
-        },
-        {
-          "week": 12,
-          "correct": 9,
-          "total": 16,
-          "ats_correct": 7.5,
-          "ats_total": 16
         }
       ]
     },
     {
-      "expert": "matt-bowen",
-      "expert_name": "Matt Bowen",
-      "outlet": "ESPN",
-      "correct": 114,
-      "total": 177,
-      "accuracy": 0.644,
-      "ats_correct": 96.0,
-      "ats_total": 177,
-      "ats_accuracy": 0.542,
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "outlet": "CBS Sports",
+      "correct": 66,
+      "total": 103,
+      "accuracy": 0.641,
+      "ats_correct": 50.5,
+      "ats_total": 103,
+      "ats_accuracy": 0.49,
       "qualified": true,
       "weekly": [
         {
           "week": 1,
-          "correct": 12,
-          "total": 16,
-          "ats_correct": 9.5,
-          "ats_total": 16
-        },
-        {
-          "week": 2,
-          "correct": 10,
-          "total": 16,
-          "ats_correct": 7.0,
-          "ats_total": 16
-        },
-        {
-          "week": 3,
-          "correct": 7,
-          "total": 16,
-          "ats_correct": 6.0,
-          "ats_total": 16
-        },
-        {
-          "week": 4,
-          "correct": 9,
-          "total": 15,
-          "ats_correct": 5.5,
-          "ats_total": 15
-        },
-        {
-          "week": 5,
-          "correct": 9,
-          "total": 14,
-          "ats_correct": 7.5,
-          "ats_total": 14
-        },
-        {
-          "week": 6,
-          "correct": 8,
-          "total": 14,
-          "ats_correct": 5.0,
-          "ats_total": 14
-        },
-        {
-          "week": 7,
-          "correct": 7,
-          "total": 14,
-          "ats_correct": 7.0,
-          "ats_total": 14
-        },
-        {
-          "week": 8,
-          "correct": 10,
-          "total": 14,
-          "ats_correct": 8.0,
-          "ats_total": 14
-        },
-        {
-          "week": 9,
-          "correct": 14,
-          "total": 15,
-          "ats_correct": 13.0,
-          "ats_total": 15
-        },
-        {
-          "week": 10,
-          "correct": 10,
-          "total": 14,
-          "ats_correct": 11.0,
-          "ats_total": 14
-        },
-        {
-          "week": 11,
-          "correct": 8,
-          "total": 13,
-          "ats_correct": 8.0,
-          "ats_total": 13
-        },
-        {
-          "week": 12,
           "correct": 10,
           "total": 16,
           "ats_correct": 8.5,
           "ats_total": 16
-        }
-      ]
-    },
-    {
-      "expert": "tim-cowlishaw",
-      "expert_name": "Tim Cowlishaw",
-      "outlet": "Dallas Morning News",
-      "correct": 104,
-      "total": 162,
-      "accuracy": 0.642,
-      "ats_correct": 89.5,
-      "ats_total": 162,
-      "ats_accuracy": 0.552,
-      "qualified": true,
-      "weekly": [
-        {
-          "week": 1,
-          "correct": 9,
-          "total": 16,
-          "ats_correct": 6.5,
-          "ats_total": 16
         },
         {
-          "week": 3,
-          "correct": 8,
-          "total": 16,
-          "ats_correct": 7.0,
-          "ats_total": 16
-        },
-        {
-          "week": 4,
-          "correct": 10,
+          "week": 2,
+          "correct": 11,
           "total": 16,
           "ats_correct": 10.0,
           "ats_total": 16
@@ -1331,125 +1786,6 @@
           "ats_total": 14
         },
         {
-          "week": 7,
-          "correct": 8,
-          "total": 14,
-          "ats_correct": 8.0,
-          "ats_total": 14
-        },
-        {
-          "week": 8,
-          "correct": 11,
-          "total": 14,
-          "ats_correct": 9.0,
-          "ats_total": 14
-        },
-        {
-          "week": 9,
-          "correct": 12,
-          "total": 15,
-          "ats_correct": 11.0,
-          "ats_total": 15
-        },
-        {
-          "week": 10,
-          "correct": 11,
-          "total": 14,
-          "ats_correct": 12.0,
-          "ats_total": 14
-        },
-        {
-          "week": 11,
-          "correct": 8,
-          "total": 13,
-          "ats_correct": 6.0,
-          "ats_total": 13
-        },
-        {
-          "week": 12,
-          "correct": 12,
-          "total": 16,
-          "ats_correct": 9.5,
-          "ats_total": 16
-        }
-      ]
-    },
-    {
-      "expert": "conor-orr",
-      "expert_name": "Conor Orr",
-      "outlet": "NFL Around the League",
-      "correct": 104,
-      "total": 162,
-      "accuracy": 0.642,
-      "ats_correct": 86.0,
-      "ats_total": 162,
-      "ats_accuracy": 0.531,
-      "qualified": true,
-      "weekly": [
-        {
-          "week": 2,
-          "correct": 12,
-          "total": 16,
-          "ats_correct": 9.0,
-          "ats_total": 16
-        },
-        {
-          "week": 3,
-          "correct": 11,
-          "total": 16,
-          "ats_correct": 9.0,
-          "ats_total": 16
-        },
-        {
-          "week": 4,
-          "correct": 10,
-          "total": 16,
-          "ats_correct": 8.0,
-          "ats_total": 16
-        },
-        {
-          "week": 5,
-          "correct": 6,
-          "total": 14,
-          "ats_correct": 4.5,
-          "ats_total": 14
-        },
-        {
-          "week": 6,
-          "correct": 7,
-          "total": 14,
-          "ats_correct": 6.0,
-          "ats_total": 14
-        },
-        {
-          "week": 7,
-          "correct": 10,
-          "total": 14,
-          "ats_correct": 8.0,
-          "ats_total": 14
-        },
-        {
-          "week": 8,
-          "correct": 8,
-          "total": 14,
-          "ats_correct": 6.0,
-          "ats_total": 14
-        },
-        {
-          "week": 9,
-          "correct": 11,
-          "total": 15,
-          "ats_correct": 10.0,
-          "ats_total": 15
-        },
-        {
-          "week": 10,
-          "correct": 10,
-          "total": 14,
-          "ats_correct": 11.0,
-          "ats_total": 14
-        },
-        {
           "week": 11,
           "correct": 8,
           "total": 13,
@@ -1462,104 +1798,13 @@
           "total": 16,
           "ats_correct": 8.5,
           "ats_total": 16
-        }
-      ]
-    },
-    {
-      "expert": "dan-graziano",
-      "expert_name": "Dan Graziano",
-      "outlet": "ESPN",
-      "correct": 113,
-      "total": 178,
-      "accuracy": 0.635,
-      "ats_correct": 96.5,
-      "ats_total": 178,
-      "ats_accuracy": 0.542,
-      "qualified": true,
-      "weekly": [
+        },
         {
-          "week": 1,
+          "week": 14,
           "correct": 11,
-          "total": 16,
-          "ats_correct": 9.5,
-          "ats_total": 16
-        },
-        {
-          "week": 2,
-          "correct": 10,
-          "total": 16,
-          "ats_correct": 9.0,
-          "ats_total": 16
-        },
-        {
-          "week": 3,
-          "correct": 7,
-          "total": 16,
-          "ats_correct": 5.0,
-          "ats_total": 16
-        },
-        {
-          "week": 4,
-          "correct": 11,
-          "total": 16,
+          "total": 14,
           "ats_correct": 7.0,
-          "ats_total": 16
-        },
-        {
-          "week": 5,
-          "correct": 8,
-          "total": 14,
-          "ats_correct": 6.5,
           "ats_total": 14
-        },
-        {
-          "week": 6,
-          "correct": 7,
-          "total": 14,
-          "ats_correct": 6.0,
-          "ats_total": 14
-        },
-        {
-          "week": 7,
-          "correct": 9,
-          "total": 14,
-          "ats_correct": 9.0,
-          "ats_total": 14
-        },
-        {
-          "week": 8,
-          "correct": 12,
-          "total": 14,
-          "ats_correct": 10.0,
-          "ats_total": 14
-        },
-        {
-          "week": 9,
-          "correct": 10,
-          "total": 15,
-          "ats_correct": 9.0,
-          "ats_total": 15
-        },
-        {
-          "week": 10,
-          "correct": 11,
-          "total": 14,
-          "ats_correct": 12.0,
-          "ats_total": 14
-        },
-        {
-          "week": 11,
-          "correct": 8,
-          "total": 13,
-          "ats_correct": 6.0,
-          "ats_total": 13
-        },
-        {
-          "week": 12,
-          "correct": 9,
-          "total": 16,
-          "ats_correct": 7.5,
-          "ats_total": 16
         }
       ]
     },
@@ -1634,54 +1879,19 @@
       ]
     },
     {
-      "expert": "steve-gardner",
-      "expert_name": "Steve Gardner",
-      "outlet": "USA Today",
-      "correct": 56,
-      "total": 89,
-      "accuracy": 0.629,
-      "ats_correct": 47.0,
-      "ats_total": 89,
-      "ats_accuracy": 0.528,
-      "qualified": true,
+      "expert": "joe-reedy",
+      "expert_name": "Joe Reedy",
+      "outlet": "Associated Press",
+      "correct": 10,
+      "total": 16,
+      "accuracy": 0.625,
+      "ats_correct": 7.5,
+      "ats_total": 16,
+      "ats_accuracy": 0.469,
+      "qualified": false,
       "weekly": [
         {
           "week": 1,
-          "correct": 13,
-          "total": 16,
-          "ats_correct": 10.5,
-          "ats_total": 16
-        },
-        {
-          "week": 3,
-          "correct": 8,
-          "total": 16,
-          "ats_correct": 7.0,
-          "ats_total": 16
-        },
-        {
-          "week": 6,
-          "correct": 8,
-          "total": 14,
-          "ats_correct": 7.0,
-          "ats_total": 14
-        },
-        {
-          "week": 8,
-          "correct": 11,
-          "total": 14,
-          "ats_correct": 9.0,
-          "ats_total": 14
-        },
-        {
-          "week": 11,
-          "correct": 6,
-          "total": 13,
-          "ats_correct": 6.0,
-          "ats_total": 13
-        },
-        {
-          "week": 12,
           "correct": 10,
           "total": 16,
           "ats_correct": 7.5,
@@ -1690,92 +1900,15 @@
       ]
     },
     {
-      "expert": "ethan-mcreynolds",
-      "expert_name": "Ethan McReynolds",
-      "outlet": "Fox 13 Seattle",
-      "correct": 84,
-      "total": 134,
-      "accuracy": 0.627,
-      "ats_correct": 63.5,
-      "ats_total": 134,
-      "ats_accuracy": 0.474,
-      "qualified": true,
-      "weekly": [
-        {
-          "week": 1,
-          "correct": 9,
-          "total": 16,
-          "ats_correct": 6.5,
-          "ats_total": 16
-        },
-        {
-          "week": 2,
-          "correct": 11,
-          "total": 16,
-          "ats_correct": 8.0,
-          "ats_total": 16
-        },
-        {
-          "week": 4,
-          "correct": 10,
-          "total": 16,
-          "ats_correct": 6.0,
-          "ats_total": 16
-        },
-        {
-          "week": 5,
-          "correct": 8,
-          "total": 14,
-          "ats_correct": 6.5,
-          "ats_total": 14
-        },
-        {
-          "week": 6,
-          "correct": 10,
-          "total": 14,
-          "ats_correct": 7.0,
-          "ats_total": 14
-        },
-        {
-          "week": 7,
-          "correct": 6,
-          "total": 14,
-          "ats_correct": 4.0,
-          "ats_total": 14
-        },
-        {
-          "week": 8,
-          "correct": 11,
-          "total": 14,
-          "ats_correct": 9.0,
-          "ats_total": 14
-        },
-        {
-          "week": 10,
-          "correct": 9,
-          "total": 14,
-          "ats_correct": 8.0,
-          "ats_total": 14
-        },
-        {
-          "week": 12,
-          "correct": 10,
-          "total": 16,
-          "ats_correct": 8.5,
-          "ats_total": 16
-        }
-      ]
-    },
-    {
       "expert": "mike-florio",
       "expert_name": "Mike Florio",
       "outlet": "ProFootballTalk",
-      "correct": 64,
-      "total": 102,
-      "accuracy": 0.627,
-      "ats_correct": 51.5,
-      "ats_total": 102,
-      "ats_accuracy": 0.505,
+      "correct": 73,
+      "total": 117,
+      "accuracy": 0.624,
+      "ats_correct": 56.5,
+      "ats_total": 117,
+      "ats_accuracy": 0.483,
       "qualified": true,
       "weekly": [
         {
@@ -1826,153 +1959,13 @@
           "total": 16,
           "ats_correct": 7.5,
           "ats_total": 16
-        }
-      ]
-    },
-    {
-      "expert": "joe-reedy",
-      "expert_name": "Joe Reedy",
-      "outlet": "Associated Press",
-      "correct": 10,
-      "total": 16,
-      "accuracy": 0.625,
-      "ats_correct": 7.5,
-      "ats_total": 16,
-      "ats_accuracy": 0.469,
-      "qualified": false,
-      "weekly": [
-        {
-          "week": 1,
-          "correct": 10,
-          "total": 16,
-          "ats_correct": 7.5,
-          "ats_total": 16
-        }
-      ]
-    },
-    {
-      "expert": "dave-richard",
-      "expert_name": "Dave Richard",
-      "outlet": "CBS Sports",
-      "correct": 55,
-      "total": 89,
-      "accuracy": 0.618,
-      "ats_correct": 43.5,
-      "ats_total": 89,
-      "ats_accuracy": 0.489,
-      "qualified": true,
-      "weekly": [
-        {
-          "week": 1,
-          "correct": 10,
-          "total": 16,
-          "ats_correct": 8.5,
-          "ats_total": 16
         },
         {
-          "week": 2,
-          "correct": 11,
-          "total": 16,
-          "ats_correct": 10.0,
-          "ats_total": 16
-        },
-        {
-          "week": 5,
-          "correct": 7,
-          "total": 14,
-          "ats_correct": 5.5,
-          "ats_total": 14
-        },
-        {
-          "week": 6,
-          "correct": 8,
-          "total": 14,
-          "ats_correct": 5.0,
-          "ats_total": 14
-        },
-        {
-          "week": 11,
-          "correct": 8,
-          "total": 13,
-          "ats_correct": 6.0,
-          "ats_total": 13
-        },
-        {
-          "week": 12,
-          "correct": 11,
-          "total": 16,
-          "ats_correct": 8.5,
-          "ats_total": 16
-        }
-      ]
-    },
-    {
-      "expert": "ryan-wilson",
-      "expert_name": "Ryan Wilson",
-      "outlet": "CBS Sports",
-      "correct": 74,
-      "total": 120,
-      "accuracy": 0.617,
-      "ats_correct": 56.0,
-      "ats_total": 120,
-      "ats_accuracy": 0.467,
-      "qualified": true,
-      "weekly": [
-        {
-          "week": 1,
-          "correct": 12,
-          "total": 16,
-          "ats_correct": 9.5,
-          "ats_total": 16
-        },
-        {
-          "week": 2,
-          "correct": 11,
-          "total": 16,
-          "ats_correct": 8.0,
-          "ats_total": 16
-        },
-        {
-          "week": 3,
-          "correct": 7,
-          "total": 16,
-          "ats_correct": 5.0,
-          "ats_total": 16
-        },
-        {
-          "week": 4,
-          "correct": 10,
-          "total": 16,
-          "ats_correct": 8.0,
-          "ats_total": 16
-        },
-        {
-          "week": 5,
+          "week": 14,
           "correct": 9,
-          "total": 14,
-          "ats_correct": 7.5,
-          "ats_total": 14
-        },
-        {
-          "week": 6,
-          "correct": 8,
-          "total": 14,
+          "total": 15,
           "ats_correct": 5.0,
-          "ats_total": 14
-        },
-        {
-          "week": 7,
-          "correct": 7,
-          "total": 14,
-          "ats_correct": 5.0,
-          "ats_total": 14
-        },
-        {
-          "week": 8,
-          "correct": 10,
-          "total": 14,
-          "ats_correct": 8.0,
-          "ats_total": 14
+          "ats_total": 15
         }
       ]
     },
@@ -1980,12 +1973,12 @@
       "expert": "jarrett-bell",
       "expert_name": "Jarrett Bell",
       "outlet": "USA Today",
-      "correct": 109,
-      "total": 178,
-      "accuracy": 0.612,
-      "ats_correct": 87.5,
-      "ats_total": 178,
-      "ats_accuracy": 0.492,
+      "correct": 120,
+      "total": 193,
+      "accuracy": 0.622,
+      "ats_correct": 96.5,
+      "ats_total": 193,
+      "ats_accuracy": 0.5,
       "qualified": true,
       "weekly": [
         {
@@ -2071,54 +2064,68 @@
           "total": 16,
           "ats_correct": 7.5,
           "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 11,
+          "total": 15,
+          "ats_correct": 9.0,
+          "ats_total": 15
         }
       ]
     },
     {
-      "expert": "cynthia-frelund",
-      "expert_name": "Cynthia Frelund",
-      "outlet": "NFL",
-      "correct": 74,
-      "total": 121,
-      "accuracy": 0.612,
-      "ats_correct": 59.0,
-      "ats_total": 121,
-      "ats_accuracy": 0.488,
+      "expert": "ethan-mcreynolds",
+      "expert_name": "Ethan McReynolds",
+      "outlet": "Fox 13 Seattle",
+      "correct": 84,
+      "total": 135,
+      "accuracy": 0.622,
+      "ats_correct": 64.5,
+      "ats_total": 135,
+      "ats_accuracy": 0.478,
       "qualified": true,
       "weekly": [
         {
-          "week": 3,
-          "correct": 8,
+          "week": 1,
+          "correct": 9,
+          "total": 16,
+          "ats_correct": 6.5,
+          "ats_total": 16
+        },
+        {
+          "week": 2,
+          "correct": 11,
+          "total": 16,
+          "ats_correct": 8.0,
+          "ats_total": 16
+        },
+        {
+          "week": 4,
+          "correct": 10,
           "total": 16,
           "ats_correct": 6.0,
           "ats_total": 16
         },
         {
-          "week": 4,
-          "correct": 9,
-          "total": 16,
-          "ats_correct": 5.0,
-          "ats_total": 16
-        },
-        {
           "week": 5,
-          "correct": 9,
+          "correct": 8,
           "total": 14,
-          "ats_correct": 7.5,
+          "ats_correct": 6.5,
           "ats_total": 14
         },
         {
           "week": 6,
-          "correct": 8,
+          "correct": 10,
           "total": 14,
-          "ats_correct": 5.0,
+          "ats_correct": 7.0,
           "ats_total": 14
         },
         {
           "week": 7,
-          "correct": 9,
+          "correct": 6,
           "total": 14,
-          "ats_correct": 7.0,
+          "ats_correct": 4.0,
           "ats_total": 14
         },
         {
@@ -2129,32 +2136,25 @@
           "ats_total": 14
         },
         {
-          "week": 9,
-          "correct": 1,
-          "total": 1,
-          "ats_correct": 1.0,
-          "ats_total": 1
-        },
-        {
           "week": 10,
-          "correct": 10,
+          "correct": 9,
           "total": 14,
-          "ats_correct": 9.0,
+          "ats_correct": 8.0,
           "ats_total": 14
         },
         {
-          "week": 11,
-          "correct": 9,
-          "total": 13,
-          "ats_correct": 9.0,
-          "ats_total": 13
+          "week": 12,
+          "correct": 10,
+          "total": 16,
+          "ats_correct": 8.5,
+          "ats_total": 16
         },
         {
-          "week": 12,
+          "week": 14,
           "correct": 0,
-          "total": 5,
-          "ats_correct": 0.5,
-          "ats_total": 5
+          "total": 1,
+          "ats_correct": 1.0,
+          "ats_total": 1
         }
       ]
     },
@@ -2162,12 +2162,12 @@
       "expert": "jeremy-fowler",
       "expert_name": "Jeremy Fowler",
       "outlet": "ESPN",
-      "correct": 108,
-      "total": 177,
-      "accuracy": 0.61,
-      "ats_correct": 88.5,
-      "ats_total": 177,
-      "ats_accuracy": 0.5,
+      "correct": 119,
+      "total": 192,
+      "accuracy": 0.62,
+      "ats_correct": 97.5,
+      "ats_total": 192,
+      "ats_accuracy": 0.508,
       "qualified": true,
       "weekly": [
         {
@@ -2253,6 +2253,104 @@
           "total": 16,
           "ats_correct": 7.5,
           "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 11,
+          "total": 15,
+          "ats_correct": 9.0,
+          "ats_total": 15
+        }
+      ]
+    },
+    {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "outlet": "NFL",
+      "correct": 84,
+      "total": 136,
+      "accuracy": 0.618,
+      "ats_correct": 65.0,
+      "ats_total": 136,
+      "ats_accuracy": 0.478,
+      "qualified": true,
+      "weekly": [
+        {
+          "week": 3,
+          "correct": 8,
+          "total": 16,
+          "ats_correct": 6.0,
+          "ats_total": 16
+        },
+        {
+          "week": 4,
+          "correct": 9,
+          "total": 16,
+          "ats_correct": 5.0,
+          "ats_total": 16
+        },
+        {
+          "week": 5,
+          "correct": 9,
+          "total": 14,
+          "ats_correct": 7.5,
+          "ats_total": 14
+        },
+        {
+          "week": 6,
+          "correct": 8,
+          "total": 14,
+          "ats_correct": 5.0,
+          "ats_total": 14
+        },
+        {
+          "week": 7,
+          "correct": 9,
+          "total": 14,
+          "ats_correct": 7.0,
+          "ats_total": 14
+        },
+        {
+          "week": 8,
+          "correct": 11,
+          "total": 14,
+          "ats_correct": 9.0,
+          "ats_total": 14
+        },
+        {
+          "week": 9,
+          "correct": 1,
+          "total": 1,
+          "ats_correct": 1.0,
+          "ats_total": 1
+        },
+        {
+          "week": 10,
+          "correct": 10,
+          "total": 14,
+          "ats_correct": 9.0,
+          "ats_total": 14
+        },
+        {
+          "week": 11,
+          "correct": 9,
+          "total": 13,
+          "ats_correct": 9.0,
+          "ats_total": 13
+        },
+        {
+          "week": 12,
+          "correct": 0,
+          "total": 5,
+          "ats_correct": 0.5,
+          "ats_total": 5
+        },
+        {
+          "week": 14,
+          "correct": 10,
+          "total": 15,
+          "ats_correct": 6.0,
+          "ats_total": 15
         }
       ]
     },
@@ -2260,12 +2358,12 @@
       "expert": "kevin-patra",
       "expert_name": "Kevin Patra",
       "outlet": "NFL Around the League",
-      "correct": 108,
-      "total": 178,
-      "accuracy": 0.607,
-      "ats_correct": 84.5,
-      "ats_total": 178,
-      "ats_accuracy": 0.475,
+      "correct": 119,
+      "total": 193,
+      "accuracy": 0.617,
+      "ats_correct": 91.5,
+      "ats_total": 193,
+      "ats_accuracy": 0.474,
       "qualified": true,
       "weekly": [
         {
@@ -2351,6 +2449,167 @@
           "total": 16,
           "ats_correct": 6.5,
           "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 11,
+          "total": 15,
+          "ats_correct": 7.0,
+          "ats_total": 15
+        }
+      ]
+    },
+    {
+      "expert": "ryan-wilson",
+      "expert_name": "Ryan Wilson",
+      "outlet": "CBS Sports",
+      "correct": 74,
+      "total": 120,
+      "accuracy": 0.617,
+      "ats_correct": 56.0,
+      "ats_total": 120,
+      "ats_accuracy": 0.467,
+      "qualified": true,
+      "weekly": [
+        {
+          "week": 1,
+          "correct": 12,
+          "total": 16,
+          "ats_correct": 9.5,
+          "ats_total": 16
+        },
+        {
+          "week": 2,
+          "correct": 11,
+          "total": 16,
+          "ats_correct": 8.0,
+          "ats_total": 16
+        },
+        {
+          "week": 3,
+          "correct": 7,
+          "total": 16,
+          "ats_correct": 5.0,
+          "ats_total": 16
+        },
+        {
+          "week": 4,
+          "correct": 10,
+          "total": 16,
+          "ats_correct": 8.0,
+          "ats_total": 16
+        },
+        {
+          "week": 5,
+          "correct": 9,
+          "total": 14,
+          "ats_correct": 7.5,
+          "ats_total": 14
+        },
+        {
+          "week": 6,
+          "correct": 8,
+          "total": 14,
+          "ats_correct": 5.0,
+          "ats_total": 14
+        },
+        {
+          "week": 7,
+          "correct": 7,
+          "total": 14,
+          "ats_correct": 5.0,
+          "ats_total": 14
+        },
+        {
+          "week": 8,
+          "correct": 10,
+          "total": 14,
+          "ats_correct": 8.0,
+          "ats_total": 14
+        }
+      ]
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "outlet": "NFL",
+      "correct": 91,
+      "total": 149,
+      "accuracy": 0.611,
+      "ats_correct": 76.0,
+      "ats_total": 149,
+      "ats_accuracy": 0.51,
+      "qualified": true,
+      "weekly": [
+        {
+          "week": 1,
+          "correct": 10,
+          "total": 16,
+          "ats_correct": 7.5,
+          "ats_total": 16
+        },
+        {
+          "week": 2,
+          "correct": 10,
+          "total": 16,
+          "ats_correct": 7.0,
+          "ats_total": 16
+        },
+        {
+          "week": 3,
+          "correct": 10,
+          "total": 16,
+          "ats_correct": 8.0,
+          "ats_total": 16
+        },
+        {
+          "week": 7,
+          "correct": 6,
+          "total": 14,
+          "ats_correct": 6.0,
+          "ats_total": 14
+        },
+        {
+          "week": 8,
+          "correct": 9,
+          "total": 14,
+          "ats_correct": 7.0,
+          "ats_total": 14
+        },
+        {
+          "week": 9,
+          "correct": 12,
+          "total": 15,
+          "ats_correct": 11.0,
+          "ats_total": 15
+        },
+        {
+          "week": 10,
+          "correct": 7,
+          "total": 14,
+          "ats_correct": 8.0,
+          "ats_total": 14
+        },
+        {
+          "week": 11,
+          "correct": 7,
+          "total": 13,
+          "ats_correct": 7.0,
+          "ats_total": 13
+        },
+        {
+          "week": 12,
+          "correct": 9,
+          "total": 16,
+          "ats_correct": 7.5,
+          "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 11,
+          "total": 15,
+          "ats_correct": 7.0,
+          "ats_total": 15
         }
       ]
     },
@@ -2358,12 +2617,12 @@
       "expert": "seth-wickersham",
       "expert_name": "Seth Wickersham",
       "outlet": "ESPN",
-      "correct": 107,
-      "total": 178,
-      "accuracy": 0.601,
-      "ats_correct": 84.5,
-      "ats_total": 178,
-      "ats_accuracy": 0.475,
+      "correct": 117,
+      "total": 193,
+      "accuracy": 0.606,
+      "ats_correct": 92.5,
+      "ats_total": 193,
+      "ats_accuracy": 0.479,
       "qualified": true,
       "weekly": [
         {
@@ -2449,6 +2708,13 @@
           "total": 16,
           "ats_correct": 5.5,
           "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 10,
+          "total": 15,
+          "ats_correct": 8.0,
+          "ats_total": 15
         }
       ]
     },
@@ -2456,12 +2722,12 @@
       "expert": "colleen-wolfe",
       "expert_name": "Colleen Wolfe",
       "outlet": "NFL",
-      "correct": 107,
-      "total": 178,
-      "accuracy": 0.601,
-      "ats_correct": 87.5,
-      "ats_total": 178,
-      "ats_accuracy": 0.492,
+      "correct": 117,
+      "total": 193,
+      "accuracy": 0.606,
+      "ats_correct": 95.5,
+      "ats_total": 193,
+      "ats_accuracy": 0.495,
       "qualified": true,
       "weekly": [
         {
@@ -2547,6 +2813,13 @@
           "total": 16,
           "ats_correct": 8.5,
           "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 10,
+          "total": 15,
+          "ats_correct": 8.0,
+          "ats_total": 15
         }
       ]
     },
@@ -2554,12 +2827,12 @@
       "expert": "pamela-maldonado",
       "expert_name": "Pamela Maldonado",
       "outlet": "ESPN",
-      "correct": 106,
-      "total": 177,
+      "correct": 115,
+      "total": 192,
       "accuracy": 0.599,
-      "ats_correct": 85.5,
-      "ats_total": 177,
-      "ats_accuracy": 0.483,
+      "ats_correct": 92.5,
+      "ats_total": 192,
+      "ats_accuracy": 0.482,
       "qualified": true,
       "weekly": [
         {
@@ -2645,6 +2918,13 @@
           "total": 16,
           "ats_correct": 9.5,
           "ats_total": 16
+        },
+        {
+          "week": 14,
+          "correct": 9,
+          "total": 15,
+          "ats_correct": 7.0,
+          "ats_total": 15
         }
       ]
     },
@@ -2652,12 +2932,12 @@
       "expert": "ben-solak",
       "expert_name": "Ben Solak",
       "outlet": "ESPN",
-      "correct": 97,
-      "total": 162,
+      "correct": 106,
+      "total": 177,
       "accuracy": 0.599,
-      "ats_correct": 75.5,
-      "ats_total": 162,
-      "ats_accuracy": 0.466,
+      "ats_correct": 80.5,
+      "ats_total": 177,
+      "ats_accuracy": 0.455,
       "qualified": true,
       "weekly": [
         {
@@ -2736,83 +3016,13 @@
           "total": 16,
           "ats_correct": 5.5,
           "ats_total": 16
-        }
-      ]
-    },
-    {
-      "expert": "bucky-brooks",
-      "expert_name": "Bucky Brooks",
-      "outlet": "NFL",
-      "correct": 80,
-      "total": 134,
-      "accuracy": 0.597,
-      "ats_correct": 69.0,
-      "ats_total": 134,
-      "ats_accuracy": 0.515,
-      "qualified": true,
-      "weekly": [
-        {
-          "week": 1,
-          "correct": 10,
-          "total": 16,
-          "ats_correct": 7.5,
-          "ats_total": 16
         },
         {
-          "week": 2,
-          "correct": 10,
-          "total": 16,
-          "ats_correct": 7.0,
-          "ats_total": 16
-        },
-        {
-          "week": 3,
-          "correct": 10,
-          "total": 16,
-          "ats_correct": 8.0,
-          "ats_total": 16
-        },
-        {
-          "week": 7,
-          "correct": 6,
-          "total": 14,
-          "ats_correct": 6.0,
-          "ats_total": 14
-        },
-        {
-          "week": 8,
+          "week": 14,
           "correct": 9,
-          "total": 14,
-          "ats_correct": 7.0,
-          "ats_total": 14
-        },
-        {
-          "week": 9,
-          "correct": 12,
           "total": 15,
-          "ats_correct": 11.0,
+          "ats_correct": 5.0,
           "ats_total": 15
-        },
-        {
-          "week": 10,
-          "correct": 7,
-          "total": 14,
-          "ats_correct": 8.0,
-          "ats_total": 14
-        },
-        {
-          "week": 11,
-          "correct": 7,
-          "total": 13,
-          "ats_correct": 7.0,
-          "ats_total": 13
-        },
-        {
-          "week": 12,
-          "correct": 9,
-          "total": 16,
-          "ats_correct": 7.5,
-          "ats_total": 16
         }
       ]
     },
@@ -3031,11 +3241,11 @@
       "expert_name": "Chris Simms",
       "outlet": "ProFootballTalk",
       "correct": 4,
-      "total": 8,
-      "accuracy": 0.5,
-      "ats_correct": 4.5,
-      "ats_total": 8,
-      "ats_accuracy": 0.562,
+      "total": 9,
+      "accuracy": 0.444,
+      "ats_correct": 5.5,
+      "ats_total": 9,
+      "ats_accuracy": 0.611,
       "qualified": false,
       "weekly": [
         {
@@ -3065,6 +3275,13 @@
           "total": 5,
           "ats_correct": 2.5,
           "ats_total": 5
+        },
+        {
+          "week": 14,
+          "correct": 0,
+          "total": 1,
+          "ats_correct": 1.0,
+          "ats_total": 1
         }
       ]
     }
