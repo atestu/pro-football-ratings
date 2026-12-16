@@ -1,0 +1,525 @@
+{
+  "season": 2026,
+  "week": 15,
+  "season_type": "REG",
+  "scraped_at": "2026-12-16T21:32:47Z",
+  "sources": [
+    "fantasynerds"
+  ],
+  "games": [
+    {
+      "game_id": "2026_15_SF_LAC",
+      "away_team": "SF",
+      "home_team": "LAC"
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "away_team": "SEA",
+      "home_team": "PHI"
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "away_team": "CHI",
+      "home_team": "BUF"
+    },
+    {
+      "game_id": "2026_15_CIN_CAR",
+      "away_team": "CIN",
+      "home_team": "CAR"
+    },
+    {
+      "game_id": "2026_15_MIA_GB",
+      "away_team": "MIA",
+      "home_team": "GB"
+    },
+    {
+      "game_id": "2026_15_JAX_HOU",
+      "away_team": "JAX",
+      "home_team": "HOU"
+    },
+    {
+      "game_id": "2026_15_CLE_NYG",
+      "away_team": "CLE",
+      "home_team": "NYG"
+    },
+    {
+      "game_id": "2026_15_BAL_PIT",
+      "away_team": "BAL",
+      "home_team": "PIT"
+    },
+    {
+      "game_id": "2026_15_NO_TB",
+      "away_team": "NO",
+      "home_team": "TB"
+    },
+    {
+      "game_id": "2026_15_IND_TEN",
+      "away_team": "IND",
+      "home_team": "TEN"
+    },
+    {
+      "game_id": "2026_15_ATL_WAS",
+      "away_team": "ATL",
+      "home_team": "WAS"
+    },
+    {
+      "game_id": "2026_15_NYJ_ARI",
+      "away_team": "NYJ",
+      "home_team": "ARI"
+    },
+    {
+      "game_id": "2026_15_DAL_LA",
+      "away_team": "DAL",
+      "home_team": "LA"
+    },
+    {
+      "game_id": "2026_15_DEN_LV",
+      "away_team": "DEN",
+      "home_team": "LV"
+    },
+    {
+      "game_id": "2026_15_DET_MIN",
+      "away_team": "DET",
+      "home_team": "MIN"
+    },
+    {
+      "game_id": "2026_15_NE_KC",
+      "away_team": "NE",
+      "home_team": "KC"
+    }
+  ],
+  "picks": [
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_SF_LAC",
+      "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_SF_LAC",
+      "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_SF_LAC",
+      "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_SEA_PHI",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_SEA_PHI",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_SEA_PHI",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_CHI_BUF",
+      "pick": "BUF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_CHI_BUF",
+      "pick": "BUF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_CHI_BUF",
+      "pick": "BUF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_CIN_CAR",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_CIN_CAR",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_CIN_CAR",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_MIA_GB",
+      "pick": "GB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_MIA_GB",
+      "pick": "GB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_MIA_GB",
+      "pick": "GB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_JAX_HOU",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_JAX_HOU",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_JAX_HOU",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_CLE_NYG",
+      "pick": "NYG",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_CLE_NYG",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_CLE_NYG",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_BAL_PIT",
+      "pick": "PIT",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_BAL_PIT",
+      "pick": "PIT",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_BAL_PIT",
+      "pick": "PIT",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_NO_TB",
+      "pick": "TB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_NO_TB",
+      "pick": "TB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_NO_TB",
+      "pick": "TB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_IND_TEN",
+      "pick": "TEN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_IND_TEN",
+      "pick": "TEN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_IND_TEN",
+      "pick": "IND",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_ATL_WAS",
+      "pick": "WAS",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_ATL_WAS",
+      "pick": "WAS",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_ATL_WAS",
+      "pick": "WAS",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_NYJ_ARI",
+      "pick": "ARI",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_NYJ_ARI",
+      "pick": "NYJ",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_NYJ_ARI",
+      "pick": "NYJ",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_DAL_LA",
+      "pick": "LA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_DAL_LA",
+      "pick": "LA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_DAL_LA",
+      "pick": "LA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_DEN_LV",
+      "pick": "DEN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_DEN_LV",
+      "pick": "DEN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_DEN_LV",
+      "pick": "DEN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_DET_MIN",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_DET_MIN",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_DET_MIN",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "yahoo-users",
+      "expert_name": "Yahoo Users",
+      "source": "fantasynerds",
+      "outlet": "Yahoo Sports",
+      "game_id": "2026_15_NE_KC",
+      "pick": "KC",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "vinnie-iyer",
+      "expert_name": "Vinnie Iyer",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_NE_KC",
+      "pick": "KC",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bill-bender",
+      "expert_name": "Bill Bender",
+      "source": "fantasynerds",
+      "outlet": "Sporting News",
+      "game_id": "2026_15_NE_KC",
+      "pick": "KC",
+      "pick_type": "straight_up"
+    }
+  ]
+}
