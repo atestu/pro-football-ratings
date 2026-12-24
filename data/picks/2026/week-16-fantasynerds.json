@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "season_type": "REG",
-  "scraped_at": "2026-12-23T19:29:11Z",
+  "scraped_at": "2026-12-24T19:25:58Z",
   "sources": [
     "fantasynerds"
   ],
@@ -90,6 +90,15 @@
   ],
   "picks": [
     {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "HOU",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "lindsey-thiry",
       "expert_name": "Lindsey Thiry",
       "source": "fantasynerds",
@@ -117,10 +126,37 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "HOU",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "HOU",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "HOU",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
       "game_id": "2026_16_HOU_PHI",
       "pick": "HOU",
       "pick_type": "straight_up"
@@ -146,6 +182,87 @@
     {
       "expert": "matt-bowen",
       "expert_name": "Matt Bowen",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "HOU",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "HOU",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "HOU",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "HOU",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "PHI",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "HOU",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "HOU",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "HOU",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "HOU",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
       "source": "fantasynerds",
       "outlet": "ESPN",
       "game_id": "2026_16_HOU_PHI",
@@ -180,6 +297,42 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "HOU",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "HOU",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_HOU_PHI",
+      "pick": "HOU",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "GB",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "lindsey-thiry",
       "expert_name": "Lindsey Thiry",
       "source": "fantasynerds",
@@ -207,12 +360,39 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "CHI",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "CHI",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
       "game_id": "2026_16_GB_CHI",
       "pick": "GB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "CHI",
       "pick_type": "straight_up"
     },
     {
@@ -243,6 +423,87 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "CHI",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "GB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "GB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "CHI",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "GB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "GB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "CHI",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "CHI",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "CHI",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "seth-wickersham",
       "expert_name": "Seth Wickersham",
       "source": "fantasynerds",
@@ -267,6 +528,42 @@
       "outlet": "NBC 26",
       "game_id": "2026_16_GB_CHI",
       "pick": "CHI",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "CHI",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "CHI",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_GB_CHI",
+      "pick": "CHI",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "BUF",
       "pick_type": "straight_up"
     },
     {
@@ -297,10 +594,37 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "BUF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "DEN",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "BUF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
       "game_id": "2026_16_BUF_DEN",
       "pick": "BUF",
       "pick_type": "straight_up"
@@ -326,6 +650,87 @@
     {
       "expert": "matt-bowen",
       "expert_name": "Matt Bowen",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "BUF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "DEN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "BUF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "BUF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "BUF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "DEN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "DEN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "BUF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "BUF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
       "source": "fantasynerds",
       "outlet": "ESPN",
       "game_id": "2026_16_BUF_DEN",
@@ -360,6 +765,42 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "DEN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "BUF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_BUF_DEN",
+      "pick": "DEN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "LA",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "lindsey-thiry",
       "expert_name": "Lindsey Thiry",
       "source": "fantasynerds",
@@ -387,10 +828,37 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
       "game_id": "2026_16_LA_SEA",
       "pick": "SEA",
       "pick_type": "straight_up"
@@ -423,6 +891,87 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "LA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "seth-wickersham",
       "expert_name": "Seth Wickersham",
       "source": "fantasynerds",
@@ -450,6 +999,42 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "LA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_LA_SEA",
+      "pick": "SEA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "TB",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "lindsey-thiry",
       "expert_name": "Lindsey Thiry",
       "source": "fantasynerds",
@@ -464,7 +1049,7 @@
       "source": "fantasynerds",
       "outlet": "Yahoo Sports",
       "game_id": "2026_16_TB_ATL",
-      "pick": "ATL",
+      "pick": "TB",
       "pick_type": "straight_up"
     },
     {
@@ -477,12 +1062,39 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "TB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "TB",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
       "game_id": "2026_16_TB_ATL",
       "pick": "TB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "ATL",
       "pick_type": "straight_up"
     },
     {
@@ -506,6 +1118,87 @@
     {
       "expert": "matt-bowen",
       "expert_name": "Matt Bowen",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "TB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "ATL",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "ATL",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "ATL",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "ATL",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "ATL",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "TB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "TB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "ATL",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
       "source": "fantasynerds",
       "outlet": "ESPN",
       "game_id": "2026_16_TB_ATL",
@@ -540,6 +1233,42 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "TB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "TB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_TB_ATL",
+      "pick": "TB",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "lindsey-thiry",
       "expert_name": "Lindsey Thiry",
       "source": "fantasynerds",
@@ -567,10 +1296,37 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
       "game_id": "2026_16_CIN_IND",
       "pick": "CIN",
       "pick_type": "straight_up"
@@ -596,6 +1352,87 @@
     {
       "expert": "matt-bowen",
       "expert_name": "Matt Bowen",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
       "source": "fantasynerds",
       "outlet": "ESPN",
       "game_id": "2026_16_CIN_IND",
@@ -630,6 +1467,42 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_CIN_IND",
+      "pick": "CIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "lindsey-thiry",
       "expert_name": "Lindsey Thiry",
       "source": "fantasynerds",
@@ -657,10 +1530,37 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
       "game_id": "2026_16_WAS_MIN",
       "pick": "MIN",
       "pick_type": "straight_up"
@@ -686,6 +1586,87 @@
     {
       "expert": "matt-bowen",
       "expert_name": "Matt Bowen",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
       "source": "fantasynerds",
       "outlet": "ESPN",
       "game_id": "2026_16_WAS_MIN",
@@ -720,6 +1701,42 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_WAS_MIN",
+      "pick": "MIN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "CAR",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "lindsey-thiry",
       "expert_name": "Lindsey Thiry",
       "source": "fantasynerds",
@@ -747,10 +1764,37 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "CAR",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "CAR",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "CAR",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
       "game_id": "2026_16_CAR_PIT",
       "pick": "CAR",
       "pick_type": "straight_up"
@@ -783,6 +1827,87 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "PIT",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "CAR",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "CAR",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "CAR",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "CAR",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "PIT",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "PIT",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "PIT",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "CAR",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "seth-wickersham",
       "expert_name": "Seth Wickersham",
       "source": "fantasynerds",
@@ -807,6 +1932,42 @@
       "outlet": "NBC 26",
       "game_id": "2026_16_CAR_PIT",
       "pick": "CAR",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "CAR",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "CAR",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_CAR_PIT",
+      "pick": "CAR",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "CLE",
       "pick_type": "straight_up"
     },
     {
@@ -837,10 +1998,37 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "BAL",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
       "game_id": "2026_16_CLE_BAL",
       "pick": "CLE",
       "pick_type": "straight_up"
@@ -873,6 +2061,87 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "seth-wickersham",
       "expert_name": "Seth Wickersham",
       "source": "fantasynerds",
@@ -897,6 +2166,42 @@
       "outlet": "NBC 26",
       "game_id": "2026_16_CLE_BAL",
       "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_CLE_BAL",
+      "pick": "CLE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "LAC",
       "pick_type": "straight_up"
     },
     {
@@ -927,10 +2232,37 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "LAC",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "LAC",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "LAC",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
       "game_id": "2026_16_LAC_MIA",
       "pick": "LAC",
       "pick_type": "straight_up"
@@ -963,6 +2295,87 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "MIA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "LAC",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "LAC",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "LAC",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "LAC",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "MIA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "LAC",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "LAC",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "LAC",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "seth-wickersham",
       "expert_name": "Seth Wickersham",
       "source": "fantasynerds",
@@ -987,6 +2400,42 @@
       "outlet": "NBC 26",
       "game_id": "2026_16_LAC_MIA",
       "pick": "LAC",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "MIA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "LAC",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_LAC_MIA",
+      "pick": "MIA",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
       "pick_type": "straight_up"
     },
     {
@@ -1017,10 +2466,37 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
       "game_id": "2026_16_ARI_NO",
       "pick": "NO",
       "pick_type": "straight_up"
@@ -1053,6 +2529,87 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "seth-wickersham",
       "expert_name": "Seth Wickersham",
       "source": "fantasynerds",
@@ -1077,6 +2634,42 @@
       "outlet": "NBC 26",
       "game_id": "2026_16_ARI_NO",
       "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_ARI_NO",
+      "pick": "NO",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NE",
       "pick_type": "straight_up"
     },
     {
@@ -1107,10 +2700,37 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NYJ",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NYJ",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
       "game_id": "2026_16_NE_NYJ",
       "pick": "NE",
       "pick_type": "straight_up"
@@ -1140,6 +2760,87 @@
       "outlet": "ESPN",
       "game_id": "2026_16_NE_NYJ",
       "pick": "NE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NYJ",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NYJ",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NYJ",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NYJ",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NYJ",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NYJ",
       "pick_type": "straight_up"
     },
     {
@@ -1170,6 +2871,42 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_NE_NYJ",
+      "pick": "NE",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "LV",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "lindsey-thiry",
       "expert_name": "Lindsey Thiry",
       "source": "fantasynerds",
@@ -1197,10 +2934,37 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "LV",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "TEN",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "LV",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
       "game_id": "2026_16_TEN_LV",
       "pick": "LV",
       "pick_type": "straight_up"
@@ -1226,6 +2990,87 @@
     {
       "expert": "matt-bowen",
       "expert_name": "Matt Bowen",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "LV",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "LV",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "TEN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "LV",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "LV",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "TEN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "TEN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "TEN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "LV",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
       "source": "fantasynerds",
       "outlet": "ESPN",
       "game_id": "2026_16_TEN_LV",
@@ -1260,6 +3105,42 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "LV",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "LV",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_TEN_LV",
+      "pick": "TEN",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_SF_KC",
+      "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "lindsey-thiry",
       "expert_name": "Lindsey Thiry",
       "source": "fantasynerds",
@@ -1287,10 +3168,37 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_SF_KC",
+      "pick": "KC",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_SF_KC",
+      "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
+      "game_id": "2026_16_SF_KC",
+      "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
       "game_id": "2026_16_SF_KC",
       "pick": "SF",
       "pick_type": "straight_up"
@@ -1320,6 +3228,87 @@
       "outlet": "ESPN",
       "game_id": "2026_16_SF_KC",
       "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_SF_KC",
+      "pick": "KC",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_SF_KC",
+      "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_SF_KC",
+      "pick": "KC",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_SF_KC",
+      "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_SF_KC",
+      "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_SF_KC",
+      "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_SF_KC",
+      "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_SF_KC",
+      "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_SF_KC",
+      "pick": "KC",
       "pick_type": "straight_up"
     },
     {
@@ -1350,6 +3339,42 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_SF_KC",
+      "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_SF_KC",
+      "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_SF_KC",
+      "pick": "SF",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "lindsey-thiry",
       "expert_name": "Lindsey Thiry",
       "source": "fantasynerds",
@@ -1377,10 +3402,37 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
       "game_id": "2026_16_JAX_DAL",
       "pick": "JAX",
       "pick_type": "straight_up"
@@ -1406,6 +3458,87 @@
     {
       "expert": "matt-bowen",
       "expert_name": "Matt Bowen",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "DAL",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "DAL",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "DAL",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
       "source": "fantasynerds",
       "outlet": "ESPN",
       "game_id": "2026_16_JAX_DAL",
@@ -1440,6 +3573,42 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_JAX_DAL",
+      "pick": "JAX",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jason-reid",
+      "expert_name": "Jason Reid",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "lindsey-thiry",
       "expert_name": "Lindsey Thiry",
       "source": "fantasynerds",
@@ -1467,10 +3636,37 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "cynthia-frelund",
+      "expert_name": "Cynthia Frelund",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "dave-richard",
+      "expert_name": "Dave Richard",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "mike-clay",
       "expert_name": "Mike Clay",
       "source": "fantasynerds",
       "outlet": "ESPN",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pete-prisco",
+      "expert_name": "Pete Prisco",
+      "source": "fantasynerds",
+      "outlet": "CBS Sports",
       "game_id": "2026_16_NYG_DET",
       "pick": "DET",
       "pick_type": "straight_up"
@@ -1503,6 +3699,87 @@
       "pick_type": "straight_up"
     },
     {
+      "expert": "jarrett-bell",
+      "expert_name": "Jarrett Bell",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "tim-cowlishaw",
+      "expert_name": "Tim Cowlishaw",
+      "source": "fantasynerds",
+      "outlet": "Dallas Morning News",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "jeremy-fowler",
+      "expert_name": "Jeremy Fowler",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "colleen-wolfe",
+      "expert_name": "Colleen Wolfe",
+      "source": "fantasynerds",
+      "outlet": "NFL",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "kevin-patra",
+      "expert_name": "Kevin Patra",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "steve-gardner",
+      "expert_name": "Steve Gardner",
+      "source": "fantasynerds",
+      "outlet": "USA Today",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "mike-florio",
+      "expert_name": "Mike Florio",
+      "source": "fantasynerds",
+      "outlet": "NBC Sports",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "pamela-maldonado",
+      "expert_name": "Pamela Maldonado",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "ben-solak",
+      "expert_name": "Ben Solak",
+      "source": "fantasynerds",
+      "outlet": "ESPN",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
       "expert": "seth-wickersham",
       "expert_name": "Seth Wickersham",
       "source": "fantasynerds",
@@ -1525,6 +3802,33 @@
       "expert_name": "John Miller",
       "source": "fantasynerds",
       "outlet": "NBC 26",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "conor-orr",
+      "expert_name": "Conor Orr",
+      "source": "fantasynerds",
+      "outlet": "NFL Around the League",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "chris-simms",
+      "expert_name": "Chris Simms",
+      "source": "fantasynerds",
+      "outlet": "ProFootballTalk",
+      "game_id": "2026_16_NYG_DET",
+      "pick": "DET",
+      "pick_type": "straight_up"
+    },
+    {
+      "expert": "bucky-brooks",
+      "expert_name": "Bucky Brooks",
+      "source": "fantasynerds",
+      "outlet": "NFL",
       "game_id": "2026_16_NYG_DET",
       "pick": "DET",
       "pick_type": "straight_up"
